@@ -1,0 +1,1222 @@
+distance_m,elevation_m,unit,X,Y
+0,1677.0,"Pennsylvanian, Permian and Triassic strata",469146.6,5645847.4
+25,1678.6,"Pennsylvanian, Permian and Triassic strata",469168.0,5645860.3
+50,1679.5,"Pennsylvanian, Permian and Triassic strata",469189.5,5645873.2
+75,1681.4,"Pennsylvanian, Permian and Triassic strata",469210.9,5645886.0
+100,1681.4,"Pennsylvanian, Permian and Triassic strata",469232.3,5645898.9
+125,1684.7,"Pennsylvanian, Permian and Triassic strata",469253.8,5645911.7
+150,1689.2,"Pennsylvanian, Permian and Triassic strata",469275.2,5645924.6
+175,1696.3,"Pennsylvanian, Permian and Triassic strata",469296.7,5645937.4
+200,1701.6,"Pennsylvanian, Permian and Triassic strata",469318.1,5645950.3
+225,1707.1,"Pennsylvanian, Permian and Triassic strata",469339.5,5645963.2
+250,1712.7,"Pennsylvanian, Permian and Triassic strata",469361.0,5645976.0
+275,1712.7,"Pennsylvanian, Permian and Triassic strata",469382.4,5645988.9
+300,1732.0,"Pennsylvanian, Permian and Triassic strata",469403.9,5646001.7
+325,1741.9,"Pennsylvanian, Permian and Triassic strata",469425.3,5646014.6
+350,1758.9,"Pennsylvanian, Permian and Triassic strata",469446.7,5646027.4
+375,1769.3,"Pennsylvanian, Permian and Triassic strata",469468.2,5646040.3
+400,1782.8,"Pennsylvanian, Permian and Triassic strata",469489.6,5646053.2
+425,1792.6,"Pennsylvanian, Permian and Triassic strata",469511.1,5646066.0
+450,1793.4,"Pennsylvanian, Permian and Triassic strata",469532.5,5646078.9
+475,1802.0,"Pennsylvanian, Permian and Triassic strata",469553.9,5646091.7
+500,1816.7,"Pennsylvanian, Permian and Triassic strata",469575.4,5646104.6
+525,1835.7,"Pennsylvanian, Permian and Triassic strata",469596.8,5646117.4
+550,1847.7,"Pennsylvanian, Permian and Triassic strata",469618.3,5646130.3
+575,1875.0,"Pennsylvanian, Permian and Triassic strata",469639.7,5646143.2
+600,1882.7,"Pennsylvanian, Permian and Triassic strata",469661.1,5646156.0
+625,1882.7,"Pennsylvanian, Permian and Triassic strata",469682.6,5646168.9
+650,1892.9,"Pennsylvanian, Permian and Triassic strata",469704.0,5646181.7
+675,1920.1,"Pennsylvanian, Permian and Triassic strata",469725.5,5646194.6
+700,1920.5,"Pennsylvanian, Permian and Triassic strata",469746.9,5646207.4
+725,1946.5,"Pennsylvanian, Permian and Triassic strata",469768.3,5646220.3
+750,1948.1,"Pennsylvanian, Permian and Triassic strata",469789.8,5646233.2
+775,1963.5,"Pennsylvanian, Permian and Triassic strata",469811.2,5646246.0
+800,1985.1,"Pennsylvanian, Permian and Triassic strata",469832.7,5646258.9
+825,1998.0,"Pennsylvanian, Permian and Triassic strata",469854.1,5646271.7
+850,2040.8,"Pennsylvanian, Permian and Triassic strata",469875.5,5646284.6
+875,2044.8,"Pennsylvanian, Permian and Triassic strata",469897.0,5646297.4
+900,2068.4,"Pennsylvanian, Permian and Triassic strata",469918.4,5646310.3
+925,2077.2,"Pennsylvanian, Permian and Triassic strata",469939.9,5646323.2
+950,2097.2,"Pennsylvanian, Permian and Triassic strata",469961.3,5646336.0
+975,2097.2,"Pennsylvanian, Permian and Triassic strata",469982.7,5646348.9
+1000,2114.3,"Pennsylvanian, Permian and Triassic strata",470004.2,5646361.7
+1025,2120.7,Mississippian strata,470025.6,5646374.6
+1050,2108.4,Mississippian strata,470047.1,5646387.5
+1075,2097.2,Mississippian strata,470068.5,5646400.3
+1100,2082.2,Mississippian strata,470089.9,5646413.2
+1125,2066.2,Mississippian strata,470111.4,5646426.0
+1150,2066.2,Mississippian strata,470132.8,5646438.9
+1175,2048.9,Mississippian strata,470154.3,5646451.7
+1200,2036.5,Mississippian strata,470175.7,5646464.6
+1225,2021.0,Mississippian strata,470197.1,5646477.5
+1250,2012.1,Mississippian strata,470218.6,5646490.3
+1275,1998.9,Mississippian strata,470240.0,5646503.2
+1300,1989.7,Mississippian strata,470261.5,5646516.0
+1325,1986.8,Mississippian strata,470282.9,5646528.9
+1350,1977.7,Mississippian strata,470304.3,5646541.7
+1375,1965.7,Mississippian strata,470325.8,5646554.6
+1400,1956.8,Mississippian strata,470347.2,5646567.5
+1425,1945.0,Mississippian strata,470368.7,5646580.3
+1450,1936.3,Mississippian strata,470390.1,5646593.2
+1475,1924.2,Mississippian strata,470411.6,5646606.0
+1500,1915.3,Mississippian strata,470433.0,5646618.9
+1525,1912.6,Mississippian strata,470454.4,5646631.7
+1550,1903.3,Mississippian strata,470475.9,5646644.6
+1575,1897.4,Mississippian strata,470497.3,5646657.5
+1600,1899.5,Mississippian strata,470518.8,5646670.3
+1625,1908.6,Mississippian strata,470540.2,5646683.2
+1650,1920.8,Mississippian strata,470561.6,5646696.0
+1675,1932.2,Mississippian strata,470583.1,5646708.9
+1700,1932.2,Mississippian strata,470604.5,5646721.7
+1725,1930.1,Mississippian strata,470626.0,5646734.6
+1750,1936.0,Mississippian strata,470647.4,5646747.5
+1775,1940.3,Mississippian strata,470668.8,5646760.3
+1800,1950.4,Mississippian strata,470690.3,5646773.2
+1825,1955.7,Mississippian strata,470711.7,5646786.0
+1850,1965.9,Mississippian strata,470733.2,5646798.9
+1875,1957.9,Mississippian strata,470754.6,5646811.8
+1900,1967.7,Mississippian strata,470776.0,5646824.6
+1925,1960.7,Mississippian strata,470797.5,5646837.5
+1950,1964.6,Mississippian strata,470818.9,5646850.3
+1975,1954.5,Mississippian strata,470840.4,5646863.2
+2000,1945.7,Mississippian strata,470861.8,5646876.0
+2025,1949.7,Mississippian strata,470883.2,5646888.9
+2050,1939.4,Mississippian strata,470904.7,5646901.8
+2075,1943.5,Mississippian strata,470926.1,5646914.6
+2100,1936.0,Mississippian strata,470947.6,5646927.5
+2125,1937.9,Mississippian strata,470969.0,5646940.3
+2150,1934.1,Mississippian strata,470990.4,5646953.2
+2175,1944.2,Mississippian strata,471011.9,5646966.0
+2200,1950.1,Mississippian strata,471033.3,5646978.9
+2225,1950.1,Mississippian strata,471054.8,5646991.8
+2250,1944.4,Mississippian strata,471076.2,5647004.6
+2275,1938.2,Mississippian strata,471097.6,5647017.5
+2300,1924.5,Mississippian strata,471119.1,5647030.3
+2325,1927.9,Devonian (undivided),471140.5,5647043.2
+2350,1923.8,Devonian (undivided),471162.0,5647056.0
+2375,1925.0,Devonian (undivided),471183.4,5647068.9
+2400,1918.8,Devonian (undivided),471204.8,5647081.8
+2425,1917.1,Devonian (undivided),471226.3,5647094.6
+2450,1913.1,Devonian (undivided),471247.7,5647107.5
+2475,1921.3,Devonian (undivided),471269.2,5647120.3
+2500,1921.4,Devonian (undivided),471290.6,5647133.2
+2525,1933.1,Devonian (undivided),471312.0,5647146.0
+2550,1934.7,Devonian (undivided),471333.5,5647158.9
+2575,1934.7,Devonian (undivided),471354.9,5647171.8
+2600,1937.2,Devonian (undivided),471376.4,5647184.6
+2625,1949.5,Devonian (undivided),471397.8,5647197.5
+2650,1955.4,Devonian (undivided),471419.2,5647210.3
+2675,1966.9,Devonian (undivided),471440.7,5647223.2
+2700,1971.3,Devonian (undivided),471462.1,5647236.1
+2725,1982.2,Devonian (undivided),471483.6,5647248.9
+2750,1974.8,Devonian (undivided),471505.0,5647261.8
+2775,1985.0,Devonian (undivided),471526.4,5647274.6
+2800,1985.5,Devonian (undivided),471547.9,5647287.5
+2825,1993.1,Devonian (undivided),471569.3,5647300.3
+2850,1993.2,Devonian (undivided),471590.8,5647313.2
+2875,1994.4,Devonian (undivided),471612.2,5647326.1
+2900,2001.7,Devonian (undivided),471633.6,5647338.9
+2925,1997.2,Devonian (undivided),471655.1,5647351.8
+2950,1998.9,Devonian (undivided),471676.5,5647364.6
+2975,1979.1,Devonian (undivided),471698.0,5647377.5
+3000,1973.2,Devonian (undivided),471719.4,5647390.3
+3025,1953.5,Devonian (undivided),471740.8,5647403.2
+3050,1946.8,Devonian (undivided),471762.3,5647416.1
+3075,1926.3,Devonian (undivided),471783.7,5647428.9
+3100,1926.3,Devonian (undivided),471805.2,5647441.8
+3125,1905.0,Devonian (undivided),471826.6,5647454.6
+3150,1897.6,Devonian (undivided),471848.0,5647467.5
+3175,1876.4,Devonian (undivided),471869.5,5647480.3
+3200,1870.1,Devonian (undivided),471890.9,5647493.2
+3225,1851.8,"Pennsylvanian, Permian and Triassic strata",471912.4,5647506.1
+3250,1846.0,"Pennsylvanian, Permian and Triassic strata",471933.8,5647518.9
+3275,1834.8,"Pennsylvanian, Permian and Triassic strata",471955.2,5647531.8
+3300,1829.4,"Pennsylvanian, Permian and Triassic strata",471976.7,5647544.6
+3325,1813.2,"Pennsylvanian, Permian and Triassic strata",471998.1,5647557.5
+3350,1808.0,"Pennsylvanian, Permian and Triassic strata",472019.6,5647570.3
+3375,1792.1,"Pennsylvanian, Permian and Triassic strata",472041.0,5647583.2
+3400,1787.4,"Pennsylvanian, Permian and Triassic strata",472062.4,5647596.1
+3425,1772.0,"Pennsylvanian, Permian and Triassic strata",472083.9,5647608.9
+3450,1772.0,"Pennsylvanian, Permian and Triassic strata",472105.3,5647621.8
+3475,1768.0,"Pennsylvanian, Permian and Triassic strata",472126.8,5647634.6
+3500,1771.9,"Pennsylvanian, Permian and Triassic strata",472148.2,5647647.5
+3525,1762.8,"Pennsylvanian, Permian and Triassic strata",472169.6,5647660.4
+3550,1757.8,"Pennsylvanian, Permian and Triassic strata",472191.1,5647673.2
+3575,1747.9,"Pennsylvanian, Permian and Triassic strata",472212.5,5647686.1
+3600,1747.4,"Pennsylvanian, Permian and Triassic strata",472234.0,5647698.9
+3625,1740.0,"Pennsylvanian, Permian and Triassic strata",472255.4,5647711.8
+3650,1739.2,"Pennsylvanian, Permian and Triassic strata",472276.8,5647724.6
+3675,1729.9,"Pennsylvanian, Permian and Triassic strata",472298.3,5647737.5
+3700,1727.2,"Pennsylvanian, Permian and Triassic strata",472319.7,5647750.4
+3725,1720.0,"Pennsylvanian, Permian and Triassic strata",472341.2,5647763.2
+3750,1714.4,"Pennsylvanian, Permian and Triassic strata",472362.6,5647776.1
+3775,1711.2,Mississippian strata,472384.1,5647788.9
+3800,1709.7,Mississippian strata,472405.5,5647801.8
+3825,1711.0,Mississippian strata,472426.9,5647814.6
+3850,1710.0,Mississippian strata,472448.4,5647827.5
+3875,1707.4,Mississippian strata,472469.8,5647840.4
+3900,1701.9,Mississippian strata,472491.3,5647853.2
+3925,1700.0,Mississippian strata,472512.7,5647866.1
+3950,1695.5,Mississippian strata,472534.1,5647878.9
+3975,1695.5,Mississippian strata,472555.6,5647891.8
+4000,1691.9,Mississippian strata,472577.0,5647904.6
+4025,1691.6,Mississippian strata,472598.5,5647917.5
+4050,1689.5,Mississippian strata,472619.9,5647930.4
+4075,1689.6,Mississippian strata,472641.3,5647943.2
+4100,1688.2,Mississippian strata,472662.8,5647956.1
+4125,1688.1,Mississippian strata,472684.2,5647968.9
+4150,1687.4,Mississippian strata,472705.7,5647981.8
+4175,1686.7,Mississippian strata,472727.1,5647994.6
+4200,1685.6,Mississippian strata,472748.5,5648007.5
+4225,1685.3,Mississippian strata,472770.0,5648020.4
+4250,1685.2,Mississippian strata,472791.4,5648033.2
+4275,1685.6,Mississippian strata,472812.9,5648046.1
+4300,1686.1,Mississippian strata,472834.3,5648058.9
+4325,1686.1,Mississippian strata,472855.7,5648071.8
+4350,1685.0,Mississippian strata,472877.2,5648084.7
+4375,1687.0,Mississippian strata,472898.6,5648097.5
+4400,1686.8,Mississippian strata,472920.1,5648110.4
+4425,1686.5,Mississippian strata,472941.5,5648123.2
+4450,1686.5,Mississippian strata,472962.9,5648136.1
+4475,1686.4,Mississippian strata,472984.4,5648148.9
+4500,1686.4,Mississippian strata,473005.8,5648161.8
+4525,1686.2,Mississippian strata,473027.3,5648174.7
+4550,1685.8,Mississippian strata,473048.7,5648187.5
+4575,1685.8,Mississippian strata,473070.1,5648200.4
+4600,1686.0,Mississippian strata,473091.6,5648213.2
+4625,1686.3,Mississippian strata,473113.0,5648226.1
+4650,1686.4,Mississippian strata,473134.5,5648238.9
+4675,1686.7,Mississippian strata,473155.9,5648251.8
+4700,1686.8,Mississippian strata,473177.3,5648264.7
+4725,1687.4,Mississippian strata,473198.8,5648277.5
+4750,1687.7,Mississippian strata,473220.2,5648290.4
+4775,1688.4,Mississippian strata,473241.7,5648303.2
+4800,1688.6,Mississippian strata,473263.1,5648316.1
+4825,1688.9,Mississippian strata,473284.5,5648328.9
+4850,1688.9,Mississippian strata,473306.0,5648341.8
+4875,1692.5,Mississippian strata,473327.4,5648354.7
+4900,1696.7,Mississippian strata,473348.9,5648367.5
+4925,1703.1,Mississippian strata,473370.3,5648380.4
+4950,1707.4,Mississippian strata,473391.7,5648393.2
+4975,1714.5,Mississippian strata,473413.2,5648406.1
+5000,1724.2,Mississippian strata,473434.6,5648418.9
+5025,1730.4,Mississippian strata,473456.1,5648431.8
+5050,1739.7,Mississippian strata,473477.5,5648444.7
+5075,1756.5,Mississippian strata,473498.9,5648457.5
+5100,1765.6,Mississippian strata,473520.4,5648470.4
+5125,1783.2,Mississippian strata,473541.8,5648483.2
+5150,1792.1,Mississippian strata,473563.3,5648496.1
+5175,1816.2,Mississippian strata,473584.7,5648508.9
+5200,1816.2,Mississippian strata,473606.1,5648521.8
+5225,1846.5,Mississippian strata,473627.6,5648534.7
+5250,1858.4,Mississippian strata,473649.0,5648547.5
+5275,1885.7,Mississippian strata,473670.5,5648560.4
+5300,1903.3,Mississippian strata,473691.9,5648573.2
+5325,1932.8,Mississippian strata,473713.3,5648586.1
+5350,1949.3,Mississippian strata,473734.8,5648599.0
+5375,1961.8,Mississippian strata,473756.2,5648611.8
+5400,1978.3,Mississippian strata,473777.7,5648624.7
+5425,2007.2,Mississippian strata,473799.1,5648637.5
+5450,2010.0,Mississippian strata,473820.5,5648650.4
+5475,2034.9,Mississippian strata,473842.0,5648663.2
+5500,2063.3,Mississippian strata,473863.4,5648676.1
+5525,2069.9,Mississippian strata,473884.9,5648689.0
+5550,2091.7,Mississippian strata,473906.3,5648701.8
+5575,2104.6,Mississippian strata,473927.7,5648714.7
+5600,2139.9,Mississippian strata,473949.2,5648727.5
+5625,2127.1,Mississippian strata,473970.6,5648740.4
+5650,2161.0,Mississippian strata,473992.1,5648753.2
+5675,2174.1,Mississippian strata,474013.5,5648766.1
+5700,2183.5,Mississippian strata,474034.9,5648779.0
+5725,2183.5,Mississippian strata,474056.4,5648791.8
+5750,2205.4,Mississippian strata,474077.8,5648804.7
+5775,2208.7,Mississippian strata,474099.3,5648817.5
+5800,2233.3,Mississippian strata,474120.7,5648830.4
+5825,2237.6,Mississippian strata,474142.1,5648843.2
+5850,2262.4,Mississippian strata,474163.6,5648856.1
+5875,2271.8,Mississippian strata,474185.0,5648869.0
+5900,2294.4,Mississippian strata,474206.5,5648881.8
+5925,2304.4,Mississippian strata,474227.9,5648894.7
+5950,2336.5,Mississippian strata,474249.4,5648907.5
+5975,2348.0,Mississippian strata,474270.8,5648920.4
+6000,2375.1,Mississippian strata,474292.2,5648933.2
+6025,2396.0,Mississippian strata,474313.7,5648946.1
+6050,2413.0,Mississippian strata,474335.1,5648959.0
+6075,2413.0,Mississippian strata,474356.6,5648971.8
+6100,2421.0,Mississippian strata,474378.0,5648984.7
+6125,2435.8,Mississippian strata,474399.4,5648997.5
+6150,2450.6,Mississippian strata,474420.9,5649010.4
+6175,2470.2,Mississippian strata,474442.3,5649023.3
+6200,2485.4,Mississippian strata,474463.8,5649036.1
+6225,2504.4,Mississippian strata,474485.2,5649049.0
+6250,2504.1,Mississippian strata,474506.6,5649061.8
+6275,2528.9,Mississippian strata,474528.1,5649074.7
+6300,2533.7,Mississippian strata,474549.5,5649087.5
+6325,2548.6,Mississippian strata,474571.0,5649100.4
+6350,2550.1,Mississippian strata,474592.4,5649113.3
+6375,2553.6,Mississippian strata,474613.8,5649126.1
+6400,2572.1,Mississippian strata,474635.3,5649139.0
+6425,2561.7,Mississippian strata,474656.7,5649151.8
+6450,2586.4,Mississippian strata,474678.2,5649164.7
+6475,2574.0,Mississippian strata,474699.6,5649177.5
+6500,2588.4,Mississippian strata,474721.0,5649190.4
+6525,2566.9,Mississippian strata,474742.5,5649203.3
+6550,2572.2,Mississippian strata,474763.9,5649216.1
+6575,2573.3,Mississippian strata,474785.4,5649229.0
+6600,2573.3,Mississippian strata,474806.8,5649241.8
+6625,2574.8,Mississippian strata,474828.2,5649254.7
+6650,2591.7,Mississippian strata,474849.7,5649267.5
+6675,2594.0,Mississippian strata,474871.1,5649280.4
+6700,2613.6,Mississippian strata,474892.6,5649293.3
+6725,2623.6,Mississippian strata,474914.0,5649306.1
+6750,2648.1,Mississippian strata,474935.4,5649319.0
+6775,2635.4,Mississippian strata,474956.9,5649331.8
+6800,2660.3,Mississippian strata,474978.3,5649344.7
+6825,2660.8,Mississippian strata,474999.8,5649357.5
+6850,2681.8,Mississippian strata,475021.2,5649370.4
+6875,2675.2,Mississippian strata,475042.6,5649383.3
+6900,2696.7,Mississippian strata,475064.1,5649396.1
+6925,2691.1,Mississippian strata,475085.5,5649409.0
+6950,2691.1,Mississippian strata,475107.0,5649421.8
+6975,2686.1,Mississippian strata,475128.4,5649434.7
+7000,2706.2,Mississippian strata,475149.8,5649447.6
+7025,2707.3,Mississippian strata,475171.3,5649460.4
+7050,2726.9,Mississippian strata,475192.7,5649473.3
+7075,2728.7,Mississippian strata,475214.2,5649486.1
+7100,2751.1,Mississippian strata,475235.6,5649499.0
+7125,2731.8,Mississippian strata,475257.0,5649511.8
+7150,2754.2,Mississippian strata,475278.5,5649524.7
+7175,2747.4,Mississippian strata,475299.9,5649537.6
+7200,2762.9,Mississippian strata,475321.4,5649550.4
+7225,2743.5,Mississippian strata,475342.8,5649563.3
+7250,2720.1,Mississippian strata,475364.2,5649576.1
+7275,2723.6,Mississippian strata,475385.7,5649589.0
+7300,2695.3,Mississippian strata,475407.1,5649601.8
+7325,2695.4,Mississippian strata,475428.6,5649614.7
+7350,2670.2,Mississippian strata,475450.0,5649627.6
+7375,2675.6,Mississippian strata,475471.4,5649640.4
+7400,2668.7,Mississippian strata,475492.9,5649653.3
+7425,2659.0,Mississippian strata,475514.3,5649666.1
+7450,2638.0,Mississippian strata,475535.8,5649679.0
+7475,2638.0,Mississippian strata,475557.2,5649691.8
+7500,2597.5,Mississippian strata,475578.6,5649704.7
+7525,2574.8,Mississippian strata,475600.1,5649717.6
+7550,2551.9,Mississippian strata,475621.5,5649730.4
+7575,2544.2,Mississippian strata,475643.0,5649743.3
+7600,2520.7,Mississippian strata,475664.4,5649756.1
+7625,2515.3,Devonian (undivided),475685.8,5649769.0
+7650,2498.9,Devonian (undivided),475707.3,5649781.8
+7675,2495.6,Devonian (undivided),475728.7,5649794.7
+7700,2492.5,Devonian (undivided),475750.2,5649807.6
+7725,2512.2,Devonian (undivided),475771.6,5649820.4
+7750,2522.7,Devonian (undivided),475793.0,5649833.3
+7775,2544.8,Devonian (undivided),475814.5,5649846.1
+7800,2561.1,Devonian (undivided),475835.9,5649859.0
+7825,2561.1,Devonian (undivided),475857.4,5649871.9
+7850,2579.3,Devonian (undivided),475878.8,5649884.7
+7875,2600.5,Devonian (undivided),475900.2,5649897.6
+7900,2616.4,Devonian (undivided),475921.7,5649910.4
+7925,2638.2,Devonian (undivided),475943.1,5649923.3
+7950,2654.2,Devonian (undivided),475964.6,5649936.1
+7975,2670.8,Devonian (undivided),475986.0,5649949.0
+8000,2668.2,Devonian (undivided),476007.4,5649961.9
+8025,2686.9,Devonian (undivided),476028.9,5649974.7
+8050,2702.4,Devonian (undivided),476050.3,5649987.6
+8075,2715.3,Devonian (undivided),476071.8,5650000.4
+8100,2731.7,Devonian (undivided),476093.2,5650013.3
+8125,2742.8,Devonian (undivided),476114.6,5650026.1
+8150,2748.3,Devonian (undivided),476136.1,5650039.0
+8175,2750.2,Devonian (undivided),476157.5,5650051.9
+8200,2737.9,Devonian (undivided),476179.0,5650064.7
+8225,2720.6,Devonian (undivided),476200.4,5650077.6
+8250,2695.9,Devonian (undivided),476221.9,5650090.4
+8275,2683.4,Devonian (undivided),476243.3,5650103.3
+8300,2648.1,Devonian (undivided),476264.7,5650116.1
+8325,2621.8,Devonian (undivided),476286.2,5650129.0
+8350,2621.8,Devonian (undivided),476307.6,5650141.9
+8375,2588.3,Devonian (undivided),476329.1,5650154.7
+8400,2549.3,Devonian (undivided),476350.5,5650167.6
+8425,2516.8,Devonian (undivided),476371.9,5650180.4
+8450,2483.3,Devonian (undivided),476393.4,5650193.3
+8475,2461.1,Devonian (undivided),476414.8,5650206.1
+8500,2437.7,Devonian (undivided),476436.3,5650219.0
+8525,2450.3,Devonian (undivided),476457.7,5650231.9
+8550,2435.1,Devonian (undivided),476479.1,5650244.7
+8575,2435.9,Devonian (undivided),476500.6,5650257.6
+8600,2424.8,Devonian (undivided),476522.0,5650270.4
+8625,2434.4,Devonian (undivided),476543.5,5650283.3
+8650,2435.2,Devonian (undivided),476564.9,5650296.2
+8675,2485.8,Devonian (undivided),476586.3,5650309.0
+8700,2485.8,Devonian (undivided),476607.8,5650321.9
+8725,2536.5,Devonian (undivided),476629.2,5650334.7
+8750,2562.5,Devonian (undivided),476650.7,5650347.6
+8775,2613.0,Devonian (undivided),476672.1,5650360.4
+8800,2636.7,Devonian (undivided),476693.5,5650373.3
+8825,2676.5,Devonian (undivided),476715.0,5650386.2
+8850,2700.5,Devonian (undivided),476736.4,5650399.0
+8875,2713.1,Devonian (undivided),476757.9,5650411.9
+8900,2707.0,Devonian (undivided),476779.3,5650424.7
+8925,2696.5,Devonian (undivided),476800.7,5650437.6
+8950,2693.2,Devonian (undivided),476822.2,5650450.4
+8975,2645.5,Devonian (undivided),476843.6,5650463.3
+9000,2619.8,Devonian (undivided),476865.1,5650476.2
+9025,2626.6,Devonian (undivided),476886.5,5650489.0
+9050,2603.8,Devonian (undivided),476907.9,5650501.9
+9075,2616.5,Devonian (undivided),476929.4,5650514.7
+9100,2603.8,Devonian (undivided),476950.8,5650527.6
+9125,2613.1,Devonian (undivided),476972.3,5650540.4
+9150,2605.7,Devonian (undivided),476993.7,5650553.3
+9175,2620.5,Devonian (undivided),477015.1,5650566.2
+9200,2546.3,Devonian (undivided),477036.6,5650579.0
+9225,2455.7,Devonian (undivided),477058.0,5650591.9
+9250,2449.7,Devonian (undivided),477079.5,5650604.7
+9275,2392.0,Devonian (undivided),477100.9,5650617.6
+9300,2345.0,Devonian (undivided),477122.3,5650630.4
+9325,2308.3,Devonian (undivided),477143.8,5650643.3
+9350,2308.7,Devonian (undivided),477165.2,5650656.2
+9375,2299.4,Devonian (undivided),477186.7,5650669.0
+9400,2215.5,Devonian (undivided),477208.1,5650681.9
+9425,2215.5,Devonian (undivided),477229.5,5650694.7
+9450,2174.0,Devonian (undivided),477251.0,5650707.6
+9475,2143.9,Devonian (undivided),477272.4,5650720.4
+9500,2118.9,Devonian (undivided),477293.9,5650733.3
+9525,2094.2,Fernie Formation and Kootenay Group,477315.3,5650746.2
+9550,2066.7,Fernie Formation and Kootenay Group,477336.7,5650759.0
+9575,2043.8,Fernie Formation and Kootenay Group,477358.2,5650771.9
+9600,2042.8,Fernie Formation and Kootenay Group,477379.6,5650784.7
+9625,2023.0,Fernie Formation and Kootenay Group,477401.1,5650797.6
+9650,2002.5,Fernie Formation and Kootenay Group,477422.5,5650810.5
+9675,1984.3,Fernie Formation and Kootenay Group,477443.9,5650823.3
+9700,1968.9,Fernie Formation and Kootenay Group,477465.4,5650836.2
+9725,1952.8,Fernie Formation and Kootenay Group,477486.8,5650849.0
+9750,1946.9,Fernie Formation and Kootenay Group,477508.3,5650861.9
+9775,1946.9,Fernie Formation and Kootenay Group,477529.7,5650874.7
+9800,1942.3,Fernie Formation and Kootenay Group,477551.1,5650887.6
+9825,1928.6,Fernie Formation and Kootenay Group,477572.6,5650900.5
+9850,1926.5,Fernie Formation and Kootenay Group,477594.0,5650913.3
+9875,1926.9,Fernie Formation and Kootenay Group,477615.5,5650926.2
+9900,1916.4,Fernie Formation and Kootenay Group,477636.9,5650939.0
+9925,1917.0,Fernie Formation and Kootenay Group,477658.3,5650951.9
+9950,1917.0,Fernie Formation and Kootenay Group,477679.8,5650964.7
+9975,1914.3,Fernie Formation and Kootenay Group,477701.2,5650977.6
+10000,1900.4,Fernie Formation and Kootenay Group,477722.7,5650990.5
+10025,1895.4,Fernie Formation and Kootenay Group,477744.1,5651003.3
+10050,1880.2,Fernie Formation and Kootenay Group,477765.5,5651016.2
+10075,1872.9,Fernie Formation and Kootenay Group,477787.0,5651029.0
+10100,1857.9,Fernie Formation and Kootenay Group,477808.4,5651041.9
+10125,1862.8,Fernie Formation and Kootenay Group,477829.9,5651054.7
+10150,1847.7,Fernie Formation and Kootenay Group,477851.3,5651067.6
+10175,1834.0,Fernie Formation and Kootenay Group,477872.7,5651080.5
+10200,1821.6,Fernie Formation and Kootenay Group,477894.2,5651093.3
+10225,1810.1,Fernie Formation and Kootenay Group,477915.6,5651106.2
+10250,1796.6,Fernie Formation and Kootenay Group,477937.1,5651119.0
+10275,1784.3,Fernie Formation and Kootenay Group,477958.5,5651131.9
+10300,1784.3,Fernie Formation and Kootenay Group,477979.9,5651144.7
+10325,1771.7,Fernie Formation and Kootenay Group,478001.4,5651157.6
+10350,1757.8,Fernie Formation and Kootenay Group,478022.8,5651170.5
+10375,1746.4,Fernie Formation and Kootenay Group,478044.3,5651183.3
+10400,1734.9,Fernie Formation and Kootenay Group,478065.7,5651196.2
+10425,1724.5,Fernie Formation and Kootenay Group,478087.2,5651209.0
+10450,1713.7,Fernie Formation and Kootenay Group,478108.6,5651221.9
+10475,1714.7,Fernie Formation and Kootenay Group,478130.0,5651234.8
+10500,1704.7,Fernie Formation and Kootenay Group,478151.5,5651247.6
+10525,1697.1,Fernie Formation and Kootenay Group,478172.9,5651260.5
+10550,1687.0,Fernie Formation and Kootenay Group,478194.4,5651273.3
+10575,1678.2,Fernie Formation and Kootenay Group,478215.8,5651286.2
+10600,1667.8,Fernie Formation and Kootenay Group,478237.2,5651299.0
+10625,1659.2,Fernie Formation and Kootenay Group,478258.7,5651311.9
+10650,1659.2,Fernie Formation and Kootenay Group,478280.1,5651324.8
+10675,1647.1,Fernie Formation and Kootenay Group,478301.6,5651337.6
+10700,1638.9,Fernie Formation and Kootenay Group,478323.0,5651350.5
+10725,1627.8,Fernie Formation and Kootenay Group,478344.4,5651363.3
+10750,1615.7,Fernie Formation and Kootenay Group,478365.9,5651376.2
+10775,1608.4,Fernie Formation and Kootenay Group,478387.3,5651389.0
+10800,1593.5,Fernie Formation and Kootenay Group,478408.8,5651401.9
+10825,1593.5,Fernie Formation and Kootenay Group,478430.2,5651414.8
+10850,1575.1,Fernie Formation and Kootenay Group,478451.6,5651427.6
+10875,1566.9,Fernie Formation and Kootenay Group,478473.1,5651440.5
+10900,1552.9,Fernie Formation and Kootenay Group,478494.5,5651453.3
+10925,1546.2,Fernie Formation and Kootenay Group,478516.0,5651466.2
+10950,1536.5,Fernie Formation and Kootenay Group,478537.4,5651479.0
+10975,1529.3,Fernie Formation and Kootenay Group,478558.8,5651491.9
+11000,1526.1,Fernie Formation and Kootenay Group,478580.3,5651504.8
+11025,1519.4,Fernie Formation and Kootenay Group,478601.7,5651517.6
+11050,1511.8,Fernie Formation and Kootenay Group,478623.2,5651530.5
+11075,1509.6,Fernie Formation and Kootenay Group,478644.6,5651543.3
+11100,1505.0,Fernie Formation and Kootenay Group,478666.0,5651556.2
+11125,1497.1,Fernie Formation and Kootenay Group,478687.5,5651569.0
+11150,1480.5,Fernie Formation and Kootenay Group,478708.9,5651581.9
+11175,1480.5,Fernie Formation and Kootenay Group,478730.4,5651594.8
+11200,1462.1,Fernie Formation and Kootenay Group,478751.8,5651607.6
+11225,1452.6,Fernie Formation and Kootenay Group,478773.2,5651620.5
+11250,1441.0,Fernie Formation and Kootenay Group,478794.7,5651633.3
+11275,1437.4,Fernie Formation and Kootenay Group,478816.1,5651646.2
+11300,1432.1,Fernie Formation and Kootenay Group,478837.6,5651659.1
+11325,1429.1,Fernie Formation and Kootenay Group,478859.0,5651671.9
+11350,1427.2,Fernie Formation and Kootenay Group,478880.4,5651684.8
+11375,1424.8,Fernie Formation and Kootenay Group,478901.9,5651697.6
+11400,1422.5,Fernie Formation and Kootenay Group,478923.3,5651710.5
+11425,1422.2,Fernie Formation and Kootenay Group,478944.8,5651723.3
+11450,1418.4,Fernie Formation and Kootenay Group,478966.2,5651736.2
+11475,1417.2,Fernie Formation and Kootenay Group,478987.6,5651749.1
+11500,1413.8,Fernie Formation and Kootenay Group,479009.1,5651761.9
+11525,1413.8,Fernie Formation and Kootenay Group,479030.5,5651774.8
+11550,1410.3,Fernie Formation and Kootenay Group,479052.0,5651787.6
+11575,1407.6,Fernie Formation and Kootenay Group,479073.4,5651800.5
+11600,1403.1,Fernie Formation and Kootenay Group,479094.8,5651813.3
+11625,1398.1,Fernie Formation and Kootenay Group,479116.3,5651826.2
+11650,1394.9,Fernie Formation and Kootenay Group,479137.7,5651839.1
+11675,1390.9,Fernie Formation and Kootenay Group,479159.2,5651851.9
+11700,1390.9,Fernie Formation and Kootenay Group,479180.6,5651864.8
+11725,1388.1,Fernie Formation and Kootenay Group,479202.0,5651877.6
+11750,1386.5,Fernie Formation and Kootenay Group,479223.5,5651890.5
+11775,1383.3,Fernie Formation and Kootenay Group,479244.9,5651903.3
+11800,1382.0,Fernie Formation and Kootenay Group,479266.4,5651916.2
+11825,1379.3,Fernie Formation and Kootenay Group,479287.8,5651929.1
+11850,1379.0,Fernie Formation and Kootenay Group,479309.2,5651941.9
+11875,1376.9,Fernie Formation and Kootenay Group,479330.7,5651954.8
+11900,1376.3,Fernie Formation and Kootenay Group,479352.1,5651967.6
+11925,1373.1,Fernie Formation and Kootenay Group,479373.6,5651980.5
+11950,1372.3,Fernie Formation and Kootenay Group,479395.0,5651993.3
+11975,1369.8,Fernie Formation and Kootenay Group,479416.4,5652006.2
+12000,1369.3,Fernie Formation and Kootenay Group,479437.9,5652019.1
+12025,1366.1,Fernie Formation and Kootenay Group,479459.3,5652031.9
+12050,1366.1,Fernie Formation and Kootenay Group,479480.8,5652044.8
+12075,1362.5,Fernie Formation and Kootenay Group,479502.2,5652057.6
+12100,1361.5,Fernie Formation and Kootenay Group,479523.6,5652070.5
+12125,1358.0,Fernie Formation and Kootenay Group,479545.1,5652083.4
+12150,1357.3,Fernie Formation and Kootenay Group,479566.5,5652096.2
+12175,1353.9,Fernie Formation and Kootenay Group,479588.0,5652109.1
+12200,1352.9,Fernie Formation and Kootenay Group,479609.4,5652121.9
+12225,1349.7,Fernie Formation and Kootenay Group,479630.8,5652134.8
+12250,1348.6,Fernie Formation and Kootenay Group,479652.3,5652147.6
+12275,1344.5,Fernie Formation and Kootenay Group,479673.7,5652160.5
+12300,1344.3,Fernie Formation and Kootenay Group,479695.2,5652173.4
+12325,1340.7,Fernie Formation and Kootenay Group,479716.6,5652186.2
+12350,1340.5,Fernie Formation and Kootenay Group,479738.0,5652199.1
+12375,1337.2,Fernie Formation and Kootenay Group,479759.5,5652211.9
+12400,1337.2,Fernie Formation and Kootenay Group,479780.9,5652224.8
+12425,1334.6,Fernie Formation and Kootenay Group,479802.4,5652237.6
+12450,1332.6,Fernie Formation and Kootenay Group,479823.8,5652250.5
+12475,1331.8,Fernie Formation and Kootenay Group,479845.2,5652263.4
+12500,1328.4,Fernie Formation and Kootenay Group,479866.7,5652276.2
+12525,1325.8,Fernie Formation and Kootenay Group,479888.1,5652289.1
+12550,1318.0,Fernie Formation and Kootenay Group,479909.6,5652301.9
+12575,1318.0,Fernie Formation and Kootenay Group,479931.0,5652314.8
+12600,1309.3,Fernie Formation and Kootenay Group,479952.4,5652327.6
+12625,1306.6,Fernie Formation and Kootenay Group,479973.9,5652340.5
+12650,1307.3,Fernie Formation and Kootenay Group,479995.3,5652353.4
+12675,1307.6,Fernie Formation and Kootenay Group,480016.8,5652366.2
+12700,1305.0,Fernie Formation and Kootenay Group,480038.2,5652379.1
+12725,1303.4,Fernie Formation and Kootenay Group,480059.7,5652391.9
+12750,1301.4,Fernie Formation and Kootenay Group,480081.1,5652404.8
+12775,1299.6,Fernie Formation and Kootenay Group,480102.5,5652417.6
+12800,1296.2,Fernie Formation and Kootenay Group,480124.0,5652430.5
+12825,1294.0,Fernie Formation and Kootenay Group,480145.4,5652443.4
+12850,1294.4,Fernie Formation and Kootenay Group,480166.9,5652456.2
+12875,1294.6,Fernie Formation and Kootenay Group,480188.3,5652469.1
+12900,1294.8,Fernie Formation and Kootenay Group,480209.7,5652481.9
+12925,1294.8,Fernie Formation and Kootenay Group,480231.2,5652494.8
+12950,1295.1,Fernie Formation and Kootenay Group,480252.6,5652507.7
+12975,1295.0,Fernie Formation and Kootenay Group,480274.1,5652520.5
+13000,1296.0,Fernie Formation and Kootenay Group,480295.5,5652533.4
+13025,1296.4,Fernie Formation and Kootenay Group,480316.9,5652546.2
+13050,1296.5,Fernie Formation and Kootenay Group,480338.4,5652559.1
+13075,1295.5,Fernie Formation and Kootenay Group,480359.8,5652571.9
+13100,1295.4,Fernie Formation and Kootenay Group,480381.3,5652584.8
+13125,1295.1,Fernie Formation and Kootenay Group,480402.7,5652597.7
+13150,1294.7,Fernie Formation and Kootenay Group,480424.1,5652610.5
+13175,1294.5,Fernie Formation and Kootenay Group,480445.6,5652623.4
+13200,1294.3,Fernie Formation and Kootenay Group,480467.0,5652636.2
+13225,1294.1,Fernie Formation and Kootenay Group,480488.5,5652649.1
+13250,1293.7,Fernie Formation and Kootenay Group,480509.9,5652661.9
+13275,1293.7,Fernie Formation and Kootenay Group,480531.3,5652674.8
+13300,1293.3,Fernie Formation and Kootenay Group,480552.8,5652687.7
+13325,1292.8,Fernie Formation and Kootenay Group,480574.2,5652700.5
+13350,1292.7,Fernie Formation and Kootenay Group,480595.7,5652713.4
+13375,1292.6,"Pennsylvanian, Permian and Triassic strata",480617.1,5652726.2
+13400,1292.7,"Pennsylvanian, Permian and Triassic strata",480638.5,5652739.1
+13425,1293.0,"Pennsylvanian, Permian and Triassic strata",480660.0,5652751.9
+13450,1293.0,"Pennsylvanian, Permian and Triassic strata",480681.4,5652764.8
+13475,1293.5,"Pennsylvanian, Permian and Triassic strata",480702.9,5652777.7
+13500,1294.1,"Pennsylvanian, Permian and Triassic strata",480724.3,5652790.5
+13525,1293.5,"Pennsylvanian, Permian and Triassic strata",480745.7,5652803.4
+13550,1293.1,"Pennsylvanian, Permian and Triassic strata",480767.2,5652816.2
+13575,1292.6,"Pennsylvanian, Permian and Triassic strata",480788.6,5652829.1
+13600,1292.5,"Pennsylvanian, Permian and Triassic strata",480810.1,5652841.9
+13625,1292.5,"Pennsylvanian, Permian and Triassic strata",480831.5,5652854.8
+13650,1293.0,"Pennsylvanian, Permian and Triassic strata",480852.9,5652867.7
+13675,1293.1,"Pennsylvanian, Permian and Triassic strata",480874.4,5652880.5
+13700,1293.4,"Pennsylvanian, Permian and Triassic strata",480895.8,5652893.4
+13725,1292.5,"Pennsylvanian, Permian and Triassic strata",480917.3,5652906.2
+13750,1292.4,"Pennsylvanian, Permian and Triassic strata",480938.7,5652919.1
+13775,1292.3,"Pennsylvanian, Permian and Triassic strata",480960.1,5652931.9
+13800,1292.3,"Pennsylvanian, Permian and Triassic strata",480981.6,5652944.8
+13825,1293.4,"Pennsylvanian, Permian and Triassic strata",481003.0,5652957.7
+13850,1293.9,"Pennsylvanian, Permian and Triassic strata",481024.5,5652970.5
+13875,1294.8,"Pennsylvanian, Permian and Triassic strata",481045.9,5652983.4
+13900,1295.2,"Pennsylvanian, Permian and Triassic strata",481067.3,5652996.2
+13925,1295.6,"Pennsylvanian, Permian and Triassic strata",481088.8,5653009.1
+13950,1295.3,"Pennsylvanian, Permian and Triassic strata",481110.2,5653022.0
+13975,1295.1,"Pennsylvanian, Permian and Triassic strata",481131.7,5653034.8
+14000,1294.6,"Pennsylvanian, Permian and Triassic strata",481153.1,5653047.7
+14025,1294.0,"Pennsylvanian, Permian and Triassic strata",481174.5,5653060.5
+14050,1293.5,"Pennsylvanian, Permian and Triassic strata",481196.0,5653073.4
+14075,1293.2,Mississippian strata,481217.4,5653086.2
+14100,1293.4,Mississippian strata,481238.9,5653099.1
+14125,1293.7,Mississippian strata,481260.3,5653112.0
+14150,1293.7,Mississippian strata,481281.7,5653124.8
+14175,1293.9,Mississippian strata,481303.2,5653137.7
+14200,1294.2,Mississippian strata,481324.6,5653150.5
+14225,1294.5,Mississippian strata,481346.1,5653163.4
+14250,1294.3,Mississippian strata,481367.5,5653176.2
+14275,1293.9,Mississippian strata,481388.9,5653189.1
+14300,1293.4,Mississippian strata,481410.4,5653202.0
+14325,1293.4,Mississippian strata,481431.8,5653214.8
+14350,1292.9,Mississippian strata,481453.3,5653227.7
+14375,1292.4,Mississippian strata,481474.7,5653240.5
+14400,1292.5,Mississippian strata,481496.1,5653253.4
+14425,1292.7,Mississippian strata,481517.6,5653266.2
+14450,1292.9,Mississippian strata,481539.0,5653279.1
+14475,1293.1,Mississippian strata,481560.5,5653292.0
+14500,1293.1,Mississippian strata,481581.9,5653304.8
+14525,1293.0,Mississippian strata,481603.3,5653317.7
+14550,1292.4,Mississippian strata,481624.8,5653330.5
+14575,1291.5,Mississippian strata,481646.2,5653343.4
+14600,1290.1,Mississippian strata,481667.7,5653356.2
+14625,1289.3,Mississippian strata,481689.1,5653369.1
+14650,1293.9,Mississippian strata,481710.5,5653382.0
+14675,1293.9,Mississippian strata,481732.0,5653394.8
+14700,1293.4,Mississippian strata,481753.4,5653407.7
+14725,1294.8,Mississippian strata,481774.9,5653420.5
+14750,1303.0,Mississippian strata,481796.3,5653433.4
+14775,1303.8,Mississippian strata,481817.7,5653446.3
+14800,1307.2,Mississippian strata,481839.2,5653459.1
+14825,1308.0,Mississippian strata,481860.6,5653472.0
+14850,1311.0,Mississippian strata,481882.1,5653484.8
+14875,1313.6,Mississippian strata,481903.5,5653497.7
+14900,1316.4,Mississippian strata,481925.0,5653510.5
+14925,1308.4,Mississippian strata,481946.4,5653523.4
+14950,1317.1,Mississippian strata,481967.8,5653536.3
+14975,1317.6,Mississippian strata,481989.3,5653549.1
+15000,1322.1,Mississippian strata,482010.7,5653562.0
+15025,1322.1,Mississippian strata,482032.2,5653574.8
+15050,1335.3,Mississippian strata,482053.6,5653587.7
+15075,1357.4,Mississippian strata,482075.0,5653600.5
+15100,1357.6,Mississippian strata,482096.5,5653613.4
+15125,1353.3,Mississippian strata,482117.9,5653626.3
+15150,1352.9,Mississippian strata,482139.4,5653639.1
+15175,1369.1,Mississippian strata,482160.8,5653652.0
+15200,1369.1,Mississippian strata,482182.2,5653664.8
+15225,1384.4,Mississippian strata,482203.7,5653677.7
+15250,1384.8,Mississippian strata,482225.1,5653690.5
+15275,1393.0,Mississippian strata,482246.6,5653703.4
+15300,1391.8,Mississippian strata,482268.0,5653716.3
+15325,1401.0,Mississippian strata,482289.4,5653729.1
+15350,1400.2,Mississippian strata,482310.9,5653742.0
+15375,1410.9,Mississippian strata,482332.3,5653754.8
+15400,1410.1,Mississippian strata,482353.8,5653767.7
+15425,1419.1,Mississippian strata,482375.2,5653780.5
+15450,1417.6,Mississippian strata,482396.6,5653793.4
+15475,1426.1,Mississippian strata,482418.1,5653806.3
+15500,1423.8,Mississippian strata,482439.5,5653819.1
+15525,1437.2,Mississippian strata,482461.0,5653832.0
+15550,1437.2,Mississippian strata,482482.4,5653844.8
+15575,1450.2,Mississippian strata,482503.8,5653857.7
+15600,1449.6,Mississippian strata,482525.3,5653870.6
+15625,1461.9,Mississippian strata,482546.7,5653883.4
+15650,1461.5,Mississippian strata,482568.2,5653896.3
+15675,1474.4,Mississippian strata,482589.6,5653909.1
+15700,1474.7,Mississippian strata,482611.0,5653922.0
+15725,1486.9,Mississippian strata,482632.5,5653934.8
+15750,1487.0,Mississippian strata,482653.9,5653947.7
+15775,1498.8,Mississippian strata,482675.4,5653960.6
+15800,1498.1,Mississippian strata,482696.8,5653973.4
+15825,1507.9,Mississippian strata,482718.2,5653986.3
+15850,1503.8,Mississippian strata,482739.7,5653999.1
+15875,1510.8,Mississippian strata,482761.1,5654012.0
+15900,1510.8,Mississippian strata,482782.6,5654024.8
+15925,1512.5,Mississippian strata,482804.0,5654037.7
+15950,1514.6,Mississippian strata,482825.4,5654050.6
+15975,1519.0,Mississippian strata,482846.9,5654063.4
+16000,1533.9,Mississippian strata,482868.3,5654076.3
+16025,1537.0,Mississippian strata,482889.8,5654089.1
+16050,1548.7,Mississippian strata,482911.2,5654102.0
+16075,1548.7,Mississippian strata,482932.6,5654114.8
+16100,1555.1,Mississippian strata,482954.1,5654127.7
+16125,1545.9,Mississippian strata,482975.5,5654140.6
+16150,1546.1,Mississippian strata,482997.0,5654153.4
+16175,1536.2,Mississippian strata,483018.4,5654166.3
+16200,1533.0,Mississippian strata,483039.8,5654179.1
+16225,1527.2,Mississippian strata,483061.3,5654192.0
+16250,1538.0,Mississippian strata,483082.7,5654204.8
+16275,1536.7,Mississippian strata,483104.2,5654217.7
+16300,1545.6,Mississippian strata,483125.6,5654230.6
+16325,1537.8,Mississippian strata,483147.0,5654243.4
+16350,1538.3,Mississippian strata,483168.5,5654256.3
+16375,1520.5,Mississippian strata,483189.9,5654269.1
+16400,1504.1,Mississippian strata,483211.4,5654282.0
+16425,1504.1,Mississippian strata,483232.8,5654294.9
+16450,1485.1,Mississippian strata,483254.2,5654307.7
+16475,1465.3,Mississippian strata,483275.7,5654320.6
+16500,1479.1,Mississippian strata,483297.1,5654333.4
+16525,1478.2,Mississippian strata,483318.6,5654346.3
+16550,1486.4,Mississippian strata,483340.0,5654359.1
+16575,1480.1,Mississippian strata,483361.4,5654372.0
+16600,1490.6,Mississippian strata,483382.9,5654384.9
+16625,1479.6,Mississippian strata,483404.3,5654397.7
+16650,1479.0,Mississippian strata,483425.8,5654410.6
+16675,1464.7,Mississippian strata,483447.2,5654423.4
+16700,1463.9,Mississippian strata,483468.6,5654436.3
+16725,1451.7,Mississippian strata,483490.1,5654449.1
+16750,1451.1,Mississippian strata,483511.5,5654462.0
+16775,1444.7,Mississippian strata,483533.0,5654474.9
+16800,1456.0,Mississippian strata,483554.4,5654487.7
+16825,1464.1,Mississippian strata,483575.8,5654500.6
+16850,1460.8,Mississippian strata,483597.3,5654513.4
+16875,1469.9,Mississippian strata,483618.7,5654526.3
+16900,1471.8,Mississippian strata,483640.2,5654539.1
+16925,1475.3,Mississippian strata,483661.6,5654552.0
+16950,1469.8,Mississippian strata,483683.0,5654564.9
+16975,1478.1,Mississippian strata,483704.5,5654577.7
+17000,1472.2,Mississippian strata,483725.9,5654590.6
+17025,1477.0,Mississippian strata,483747.4,5654603.4
+17050,1471.8,Mississippian strata,483768.8,5654616.3
+17075,1480.2,Mississippian strata,483790.2,5654629.1
+17100,1487.5,Mississippian strata,483811.7,5654642.0
+17125,1501.2,Mississippian strata,483833.1,5654654.9
+17150,1501.2,Mississippian strata,483854.6,5654667.7
+17175,1514.5,Mississippian strata,483876.0,5654680.6
+17200,1519.6,Mississippian strata,483897.5,5654693.4
+17225,1528.5,Mississippian strata,483918.9,5654706.3
+17250,1533.1,Mississippian strata,483940.3,5654719.2
+17275,1542.0,Mississippian strata,483961.8,5654732.0
+17300,1547.3,Mississippian strata,483983.2,5654744.9
+17325,1551.1,Mississippian strata,484004.7,5654757.7
+17350,1557.7,Mississippian strata,484026.1,5654770.6
+17375,1568.2,Devonian (undivided),484047.5,5654783.4
+17400,1573.1,Devonian (undivided),484069.0,5654796.3
+17425,1580.6,Devonian (undivided),484090.4,5654809.2
+17450,1581.8,Devonian (undivided),484111.9,5654822.0
+17475,1583.2,Devonian (undivided),484133.3,5654834.9
+17500,1583.2,Devonian (undivided),484154.7,5654847.7
+17525,1579.1,Devonian (undivided),484176.2,5654860.6
+17550,1560.9,Devonian (undivided),484197.6,5654873.4
+17575,1555.7,Devonian (undivided),484219.1,5654886.3
+17600,1536.4,Devonian (undivided),484240.5,5654899.2
+17625,1531.0,Devonian (undivided),484261.9,5654912.0
+17650,1513.9,Devonian (undivided),484283.4,5654924.9
+17675,1526.5,Devonian (undivided),484304.8,5654937.7
+17700,1524.0,Devonian (undivided),484326.3,5654950.6
+17725,1506.5,Devonian (undivided),484347.7,5654963.4
+17750,1499.9,Devonian (undivided),484369.1,5654976.3
+17775,1485.2,Devonian (undivided),484390.6,5654989.2
+17800,1488.5,Devonian (undivided),484412.0,5655002.0
+17825,1486.6,Devonian (undivided),484433.5,5655014.9
+17850,1494.6,Devonian (undivided),484454.9,5655027.7
+17875,1493.0,Devonian (undivided),484476.3,5655040.6
+17900,1496.2,Devonian (undivided),484497.8,5655053.4
+17925,1498.5,Devonian (undivided),484519.2,5655066.3
+17950,1493.1,Devonian (undivided),484540.7,5655079.2
+17975,1498.4,Devonian (undivided),484562.1,5655092.0
+18000,1486.8,Devonian (undivided),484583.5,5655104.9
+18025,1486.8,Devonian (undivided),484605.0,5655117.7
+18050,1469.8,Devonian (undivided),484626.4,5655130.6
+18075,1468.3,Devonian (undivided),484647.9,5655143.4
+18100,1450.6,Devonian (undivided),484669.3,5655156.3
+18125,1447.9,Devonian (undivided),484690.7,5655169.2
+18150,1423.3,Devonian (undivided),484712.2,5655182.0
+18175,1407.2,Devonian (undivided),484733.6,5655194.9
+18200,1399.5,Devonian (undivided),484755.1,5655207.7
+18225,1413.5,Devonian (undivided),484776.5,5655220.6
+18250,1438.4,Devonian (undivided),484797.9,5655233.5
+18275,1460.0,Devonian (undivided),484819.4,5655246.3
+18300,1486.2,Devonian (undivided),484840.8,5655259.2
+18325,1508.1,Devonian (undivided),484862.3,5655272.0
+18350,1532.5,Devonian (undivided),484883.7,5655284.9
+18375,1532.5,Devonian (undivided),484905.1,5655297.7
+18400,1555.5,Devonian (undivided),484926.6,5655310.6
+18425,1572.1,Devonian (undivided),484948.0,5655323.5
+18450,1598.2,Devonian (undivided),484969.5,5655336.3
+18475,1614.2,Devonian (undivided),484990.9,5655349.2
+18500,1634.3,Devonian (undivided),485012.3,5655362.0
+18525,1633.5,Devonian (undivided),485033.8,5655374.9
+18550,1646.6,Devonian (undivided),485055.2,5655387.7
+18575,1646.6,Devonian (undivided),485076.7,5655400.6
+18600,1641.4,Devonian (undivided),485098.1,5655413.5
+18625,1637.8,Devonian (undivided),485119.5,5655426.3
+18650,1608.2,Devonian (undivided),485141.0,5655439.2
+18675,1574.2,Devonian (undivided),485162.4,5655452.0
+18700,1538.5,Devonian (undivided),485183.9,5655464.9
+18725,1539.2,Devonian (undivided),485205.3,5655477.7
+18750,1516.0,Devonian (undivided),485226.7,5655490.6
+18775,1544.6,Devonian (undivided),485248.2,5655503.5
+18800,1560.9,Devonian (undivided),485269.6,5655516.3
+18825,1579.1,Devonian (undivided),485291.1,5655529.2
+18850,1589.2,Devonian (undivided),485312.5,5655542.0
+18875,1610.9,Devonian (undivided),485333.9,5655554.9
+18900,1610.9,Devonian (undivided),485355.4,5655567.7
+18925,1634.9,Devonian (undivided),485376.8,5655580.6
+18950,1647.1,Devonian (undivided),485398.3,5655593.5
+18975,1669.7,Devonian (undivided),485419.7,5655606.3
+19000,1683.3,Devonian (undivided),485441.1,5655619.2
+19025,1709.1,Devonian (undivided),485462.6,5655632.0
+19050,1722.6,Devonian (undivided),485484.0,5655644.9
+19075,1735.0,Devonian (undivided),485505.5,5655657.8
+19100,1735.0,Devonian (undivided),485526.9,5655670.6
+19125,1732.3,Devonian (undivided),485548.3,5655683.5
+19150,1714.8,Devonian (undivided),485569.8,5655696.3
+19175,1713.5,Devonian (undivided),485591.2,5655709.2
+19200,1702.2,Devonian (undivided),485612.7,5655722.0
+19225,1705.6,Devonian (undivided),485634.1,5655734.9
+19250,1705.6,Devonian (undivided),485655.5,5655747.8
+19275,1714.5,Devonian (undivided),485677.0,5655760.6
+19300,1712.7,Devonian (undivided),485698.4,5655773.5
+19325,1732.6,Devonian (undivided),485719.9,5655786.3
+19350,1720.8,Devonian (undivided),485741.3,5655799.2
+19375,1730.5,Devonian (undivided),485762.8,5655812.0
+19400,1725.2,Devonian (undivided),485784.2,5655824.9
+19425,1736.1,Devonian (undivided),485805.6,5655837.8
+19450,1738.3,Devonian (undivided),485827.1,5655850.6
+19475,1728.6,Devonian (undivided),485848.5,5655863.5
+19500,1717.7,Devonian (undivided),485870.0,5655876.3
+19525,1697.8,Devonian (undivided),485891.4,5655889.2
+19550,1678.0,Devonian (undivided),485912.8,5655902.0
+19575,1658.2,Devonian (undivided),485934.3,5655914.9
+19600,1658.5,Devonian (undivided),485955.7,5655927.8
+19625,1633.9,Devonian (undivided),485977.2,5655940.6
+19650,1604.9,Devonian (undivided),485998.6,5655953.5
+19675,1600.1,Devonian (undivided),486020.0,5655966.3
+19700,1635.8,Devonian (undivided),486041.5,5655979.2
+19725,1634.4,Devonian (undivided),486062.9,5655992.0
+19750,1656.7,Devonian (undivided),486084.4,5656004.9
+19775,1656.7,Devonian (undivided),486105.8,5656017.8
+19800,1683.7,Devonian (undivided),486127.2,5656030.6
+19825,1695.1,Devonian (undivided),486148.7,5656043.5
+19850,1724.7,Devonian (undivided),486170.1,5656056.3
+19875,1734.6,Devonian (undivided),486191.6,5656069.2
+19900,1751.9,Devonian (undivided),486213.0,5656082.1
+19925,1738.6,Devonian (undivided),486234.4,5656094.9
+19950,1746.8,Devonian (undivided),486255.9,5656107.8
+19975,1726.0,Devonian (undivided),486277.3,5656120.6
+20000,1711.7,Devonian (undivided),486298.8,5656133.5
+20025,1693.2,Devonian (undivided),486320.2,5656146.3
+20050,1717.4,Devonian (undivided),486341.6,5656159.2
+20075,1701.9,Devonian (undivided),486363.1,5656172.1
+20100,1732.7,Devonian (undivided),486384.5,5656184.9
+20125,1732.7,Mississippian strata,486406.0,5656197.8
+20150,1761.8,Mississippian strata,486427.4,5656210.6
+20175,1777.8,Mississippian strata,486448.8,5656223.5
+20200,1803.0,Mississippian strata,486470.3,5656236.3
+20225,1820.4,Mississippian strata,486491.7,5656249.2
+20250,1849.7,Mississippian strata,486513.2,5656262.1
+20275,1865.4,Mississippian strata,486534.6,5656274.9
+20300,1870.2,Mississippian strata,486556.0,5656287.8
+20325,1879.8,Mississippian strata,486577.5,5656300.6
+20350,1885.4,Mississippian strata,486598.9,5656313.5
+20375,1877.8,Mississippian strata,486620.4,5656326.3
+20400,1862.6,Mississippian strata,486641.8,5656339.2
+20425,1846.4,Mississippian strata,486663.2,5656352.1
+20450,1823.3,Mississippian strata,486684.7,5656364.9
+20475,1817.9,Mississippian strata,486706.1,5656377.8
+20500,1798.1,Mississippian strata,486727.6,5656390.6
+20525,1781.3,Mississippian strata,486749.0,5656403.5
+20550,1769.4,Mississippian strata,486770.4,5656416.3
+20575,1759.8,Mississippian strata,486791.9,5656429.2
+20600,1751.3,Mississippian strata,486813.3,5656442.1
+20625,1743.4,Mississippian strata,486834.8,5656454.9
+20650,1743.4,Mississippian strata,486856.2,5656467.8
+20675,1735.4,Mississippian strata,486877.6,5656480.6
+20700,1731.2,Mississippian strata,486899.1,5656493.5
+20725,1723.0,Mississippian strata,486920.5,5656506.4
+20750,1696.5,Devonian (undivided),486942.0,5656519.2
+20775,1652.9,Devonian (undivided),486963.4,5656532.1
+20800,1611.4,Devonian (undivided),486984.8,5656544.9
+20825,1614.6,Devonian (undivided),487006.3,5656557.8
+20850,1576.5,Devonian (undivided),487027.7,5656570.6
+20875,1539.4,Devonian (undivided),487049.2,5656583.5
+20900,1518.5,Devonian (undivided),487070.6,5656596.4
+20925,1506.4,Devonian (undivided),487092.0,5656609.2
+20950,1493.9,Devonian (undivided),487113.5,5656622.1
+20975,1480.3,Mississippian strata,487134.9,5656634.9
+21000,1480.3,Mississippian strata,487156.4,5656647.8
+21025,1466.1,Mississippian strata,487177.8,5656660.6
+21050,1452.0,Mississippian strata,487199.2,5656673.5
+21075,1434.7,Mississippian strata,487220.7,5656686.4
+21100,1418.7,Mississippian strata,487242.1,5656699.2
+21125,1420.5,Mississippian strata,487263.6,5656712.1
+21150,1422.0,Mississippian strata,487285.0,5656724.9
+21175,1423.8,Mississippian strata,487306.4,5656737.8
+21200,1431.6,Mississippian strata,487327.9,5656750.6
+21225,1440.7,Mississippian strata,487349.3,5656763.5
+21250,1453.9,Mississippian strata,487370.8,5656776.4
+21275,1464.5,Mississippian strata,487392.2,5656789.2
+21300,1480.8,Mississippian strata,487413.6,5656802.1
+21325,1482.7,Mississippian strata,487435.1,5656814.9
+21350,1484.4,Mississippian strata,487456.5,5656827.8
+21375,1487.7,Mississippian strata,487478.0,5656840.6
+21400,1495.9,Mississippian strata,487499.4,5656853.5
+21425,1503.3,Mississippian strata,487520.8,5656866.4
+21450,1514.5,Mississippian strata,487542.3,5656879.2
+21475,1523.2,Mississippian strata,487563.7,5656892.1
+21500,1538.6,Mississippian strata,487585.2,5656904.9
+21525,1538.6,Mississippian strata,487606.6,5656917.8
+21550,1554.2,Mississippian strata,487628.1,5656930.7
+21575,1566.2,Mississippian strata,487649.5,5656943.5
+21600,1580.2,Mississippian strata,487670.9,5656956.4
+21625,1591.2,Mississippian strata,487692.4,5656969.2
+21650,1600.7,Mississippian strata,487713.8,5656982.1
+21675,1608.1,Mississippian strata,487735.3,5656994.9
+21700,1610.0,Mississippian strata,487756.7,5657007.8
+21725,1618.3,Mississippian strata,487778.1,5657020.7
+21750,1630.4,Mississippian strata,487799.6,5657033.5
+21775,1640.5,Mississippian strata,487821.0,5657046.4
+21800,1657.2,Mississippian strata,487842.5,5657059.2
+21825,1668.6,Mississippian strata,487863.9,5657072.1
+21850,1684.8,Mississippian strata,487885.3,5657084.9
+21875,1684.8,Mississippian strata,487906.8,5657097.8
+21900,1700.7,Mississippian strata,487928.2,5657110.7
+21925,1711.7,Mississippian strata,487949.7,5657123.5
+21950,1728.3,Mississippian strata,487971.1,5657136.4
+21975,1739.8,Mississippian strata,487992.5,5657149.2
+22000,1758.3,Mississippian strata,488014.0,5657162.1
+22025,1770.3,Mississippian strata,488035.4,5657174.9
+22050,1778.0,Mississippian strata,488056.9,5657187.8
+22075,1799.5,Mississippian strata,488078.3,5657200.7
+22100,1814.5,Mississippian strata,488099.7,5657213.5
+22125,1838.4,Mississippian strata,488121.2,5657226.4
+22150,1853.0,Mississippian strata,488142.6,5657239.2
+22175,1873.6,Mississippian strata,488164.1,5657252.1
+22200,1885.4,Mississippian strata,488185.5,5657264.9
+22225,1897.5,Mississippian strata,488206.9,5657277.8
+22250,1909.9,Mississippian strata,488228.4,5657290.7
+22275,1932.8,Mississippian strata,488249.8,5657303.5
+22300,1943.4,Mississippian strata,488271.3,5657316.4
+22325,1959.1,Mississippian strata,488292.7,5657329.2
+22350,1949.0,Mississippian strata,488314.1,5657342.1
+22375,1944.9,Mississippian strata,488335.6,5657354.9
+22400,1944.9,Mississippian strata,488357.0,5657367.8
+22425,1949.6,Mississippian strata,488378.5,5657380.7
+22450,1925.6,Mississippian strata,488399.9,5657393.5
+22475,1912.9,Mississippian strata,488421.3,5657406.4
+22500,1889.7,Mississippian strata,488442.8,5657419.2
+22525,1879.6,Mississippian strata,488464.2,5657432.1
+22550,1861.8,Mississippian strata,488485.7,5657445.0
+22575,1859.2,Mississippian strata,488507.1,5657457.8
+22600,1846.2,Mississippian strata,488528.5,5657470.7
+22625,1800.9,Mississippian strata,488550.0,5657483.5
+22650,1765.0,Mississippian strata,488571.4,5657496.4
+22675,1716.3,Mississippian strata,488592.9,5657509.2
+22700,1698.4,Mississippian strata,488614.3,5657522.1
+22725,1667.6,Mississippian strata,488635.7,5657535.0
+22750,1667.6,Mississippian strata,488657.2,5657547.8
+22775,1637.9,Mississippian strata,488678.6,5657560.7
+22800,1619.3,Mississippian strata,488700.1,5657573.5
+22825,1567.9,Mississippian strata,488721.5,5657586.4
+22850,1553.0,Mississippian strata,488742.9,5657599.2
+22875,1521.6,Mississippian strata,488764.4,5657612.1
+22900,1509.4,Mississippian strata,488785.8,5657625.0
+22925,1506.8,Mississippian strata,488807.3,5657637.8
+22950,1493.6,Mississippian strata,488828.7,5657650.7
+22975,1476.7,Mississippian strata,488850.1,5657663.5
+23000,1478.7,Mississippian strata,488871.6,5657676.4
+23025,1487.5,Mississippian strata,488893.0,5657689.2
+23050,1508.1,Mississippian strata,488914.5,5657702.1
+23075,1512.9,Mississippian strata,488935.9,5657715.0
+23100,1517.8,Mississippian strata,488957.3,5657727.8
+23125,1517.9,Devonian (undivided),488978.8,5657740.7
+23150,1521.2,Devonian (undivided),489000.2,5657753.5
+23175,1521.4,Devonian (undivided),489021.7,5657766.4
+23200,1525.8,Devonian (undivided),489043.1,5657779.2
+23225,1537.5,Devonian (undivided),489064.5,5657792.1
+23250,1558.6,Devonian (undivided),489086.0,5657805.0
+23275,1558.6,Devonian (undivided),489107.4,5657817.8
+23300,1581.9,Devonian (undivided),489128.9,5657830.7
+23325,1595.0,Devonian (undivided),489150.3,5657843.5
+23350,1619.8,Devonian (undivided),489171.7,5657856.4
+23375,1635.5,Devonian (undivided),489193.2,5657869.3
+23400,1661.4,Devonian (undivided),489214.6,5657882.1
+23425,1678.2,Devonian (undivided),489236.1,5657895.0
+23450,1687.6,Devonian (undivided),489257.5,5657907.8
+23475,1704.6,Devonian (undivided),489278.9,5657920.7
+23500,1730.9,Devonian (undivided),489300.4,5657933.5
+23525,1747.8,Devonian (undivided),489321.8,5657946.4
+23550,1754.9,Devonian (undivided),489343.3,5657959.3
+23575,1747.9,Devonian (undivided),489364.7,5657972.1
+23600,1704.8,Devonian (undivided),489386.1,5657985.0
+23625,1704.8,Devonian (undivided),489407.6,5657997.8
+23650,1705.9,Devonian (undivided),489429.0,5658010.7
+23675,1718.4,Devonian (undivided),489450.5,5658023.5
+23700,1718.6,Devonian (undivided),489471.9,5658036.4
+23725,1734.1,Devonian (undivided),489493.3,5658049.3
+23750,1744.1,Devonian (undivided),489514.8,5658062.1
+23775,1756.4,Devonian (undivided),489536.2,5658075.0
+23800,1751.3,Devonian (undivided),489557.7,5658087.8
+23825,1759.2,Devonian (undivided),489579.1,5658100.7
+23850,1773.0,Devonian (undivided),489600.6,5658113.5
+23875,1779.8,Devonian (undivided),489622.0,5658126.4
+23900,1793.8,Devonian (undivided),489643.4,5658139.3
+23925,1799.7,Devonian (undivided),489664.9,5658152.1
+23950,1811.4,Devonian (undivided),489686.3,5658165.0
+23975,1791.9,Devonian (undivided),489707.8,5658177.8
+24000,1803.6,Devonian (undivided),489729.2,5658190.7
+24025,1811.0,Devonian (undivided),489750.6,5658203.5
+24050,1823.6,Devonian (undivided),489772.1,5658216.4
+24075,1848.4,Devonian (undivided),489793.5,5658229.3
+24100,1862.6,Devonian (undivided),489815.0,5658242.1
+24125,1888.6,Devonian (undivided),489836.4,5658255.0
+24150,1888.6,Devonian (undivided),489857.8,5658267.8
+24175,1914.6,Devonian (undivided),489879.3,5658280.7
+24200,1930.4,Devonian (undivided),489900.7,5658293.6
+24225,1953.1,Devonian (undivided),489922.2,5658306.4
+24250,1971.7,Devonian (undivided),489943.6,5658319.3
+24275,1961.5,Devonian (undivided),489965.0,5658332.1
+24300,1968.3,Devonian (undivided),489986.5,5658345.0
+24325,1946.8,Devonian (undivided),490007.9,5658357.8
+24350,1952.2,Devonian (undivided),490029.4,5658370.7
+24375,1936.5,Devonian (undivided),490050.8,5658383.6
+24400,1954.7,Devonian (undivided),490072.2,5658396.4
+24425,1976.5,Devonian (undivided),490093.7,5658409.3
+24450,1995.0,Devonian (undivided),490115.1,5658422.1
+24475,1999.6,Devonian (undivided),490136.6,5658435.0
+24500,2015.8,Devonian (undivided),490158.0,5658447.8
+24525,2005.3,Devonian (undivided),490179.4,5658460.7
+24550,2021.7,Devonian (undivided),490200.9,5658473.6
+24575,2028.2,Devonian (undivided),490222.3,5658486.4
+24600,2043.0,Devonian (undivided),490243.8,5658499.3
+24625,2055.9,Devonian (undivided),490265.2,5658512.1
+24650,2066.7,Devonian (undivided),490286.6,5658525.0
+24675,2075.1,Devonian (undivided),490308.1,5658537.8
+24700,2074.8,Devonian (undivided),490329.5,5658550.7
+24725,2085.4,Devonian (undivided),490351.0,5658563.6
+24750,2081.4,Devonian (undivided),490372.4,5658576.4
+24775,2064.8,Devonian (undivided),490393.8,5658589.3
+24800,2053.4,Middle and Upper Cambrian strata,490415.3,5658602.1
+24825,2033.3,Middle and Upper Cambrian strata,490436.7,5658615.0
+24850,2018.1,Middle and Upper Cambrian strata,490458.2,5658627.8
+24875,2018.1,Middle and Upper Cambrian strata,490479.6,5658640.7
+24900,1990.2,Middle and Upper Cambrian strata,490501.0,5658653.6
+24925,1932.9,Middle and Upper Cambrian strata,490522.5,5658666.4
+24950,1880.4,Middle and Upper Cambrian strata,490543.9,5658679.3
+24975,1819.7,Middle and Upper Cambrian strata,490565.4,5658692.1
+25000,1760.8,Middle and Upper Cambrian strata,490586.8,5658705.0
+25025,1704.0,Middle and Upper Cambrian strata,490608.2,5658717.9
+25050,1702.2,Middle and Upper Cambrian strata,490629.7,5658730.7
+25075,1655.6,Middle and Upper Cambrian strata,490651.1,5658743.6
+25100,1609.3,Middle and Upper Cambrian strata,490672.6,5658756.4
+25125,1562.1,Middle and Upper Cambrian strata,490694.0,5658769.3
+25150,1515.6,Middle and Upper Cambrian strata,490715.4,5658782.1
+25175,1487.8,Middle and Upper Cambrian strata,490736.9,5658795.0
+25200,1479.6,Middle and Upper Cambrian strata,490758.3,5658807.9
+25225,1479.6,Middle and Upper Cambrian strata,490779.8,5658820.7
+25250,1471.8,Middle and Upper Cambrian strata,490801.2,5658833.6
+25275,1462.6,Middle and Upper Cambrian strata,490822.6,5658846.4
+25300,1456.4,Middle and Upper Cambrian strata,490844.1,5658859.3
+25325,1447.4,Brazeau Formation,490865.5,5658872.1
+25350,1445.2,Brazeau Formation,490887.0,5658885.0
+25375,1437.4,Brazeau Formation,490908.4,5658897.9
+25400,1440.5,Brazeau Formation,490929.8,5658910.7
+25425,1432.3,Brazeau Formation,490951.3,5658923.6
+25450,1425.9,Brazeau Formation,490972.7,5658936.4
+25475,1418.7,Brazeau Formation,490994.2,5658949.3
+25500,1416.4,Brazeau Formation,491015.6,5658962.1
+25525,1413.9,Brazeau Formation,491037.0,5658975.0
+25550,1414.5,Brazeau Formation,491058.5,5658987.9
+25575,1418.9,Brazeau Formation,491079.9,5659000.7
+25600,1416.4,Brazeau Formation,491101.4,5659013.6
+25625,1418.0,Brazeau Formation,491122.8,5659026.4
+25650,1414.8,Brazeau Formation,491144.2,5659039.3
+25675,1414.9,Brazeau Formation,491165.7,5659052.1
+25700,1411.2,Brazeau Formation,491187.1,5659065.0
+25725,1409.5,Brazeau Formation,491208.6,5659077.9
+25750,1409.5,Brazeau Formation,491230.0,5659090.7
+25775,1410.1,Brazeau Formation,491251.4,5659103.6
+25800,1407.4,Brazeau Formation,491272.9,5659116.4
+25825,1407.4,Brazeau Formation,491294.3,5659129.3
+25850,1402.4,Brazeau Formation,491315.8,5659142.2
+25875,1400.9,Brazeau Formation,491337.2,5659155.0
+25900,1398.1,Brazeau Formation,491358.6,5659167.9
+25925,1400.5,Brazeau Formation,491380.1,5659180.7
+25950,1398.3,Brazeau Formation,491401.5,5659193.6
+25975,1399.0,Brazeau Formation,491423.0,5659206.4
+26000,1396.6,Brazeau Formation,491444.4,5659219.3
+26025,1397.6,Brazeau Formation,491465.9,5659232.2
+26050,1395.5,Brazeau Formation,491487.3,5659245.0
+26075,1397.0,Brazeau Formation,491508.7,5659257.9
+26100,1397.0,Brazeau Formation,491530.2,5659270.7
+26125,1399.1,Brazeau Formation,491551.6,5659283.6
+26150,1398.2,Brazeau Formation,491573.1,5659296.4
+26175,1400.5,Brazeau Formation,491594.5,5659309.3
+26200,1401.5,Brazeau Formation,491615.9,5659322.2
+26225,1405.1,Brazeau Formation,491637.4,5659335.0
+26250,1405.5,Brazeau Formation,491658.8,5659347.9
+26275,1406.4,Brazeau Formation,491680.3,5659360.7
+26300,1404.7,Brazeau Formation,491701.7,5659373.6
+26325,1404.4,Brazeau Formation,491723.1,5659386.4
+26350,1402.3,Brazeau Formation,491744.6,5659399.3
+26375,1402.0,Brazeau Formation,491766.0,5659412.2
+26400,1399.8,Brazeau Formation,491787.5,5659425.0
+26425,1399.5,Brazeau Formation,491808.9,5659437.9
+26450,1401.3,Brazeau Formation,491830.3,5659450.7
+26475,1398.8,Brazeau Formation,491851.8,5659463.6
+26500,1398.3,Brazeau Formation,491873.2,5659476.4
+26525,1396.4,Brazeau Formation,491894.7,5659489.3
+26550,1395.7,Brazeau Formation,491916.1,5659502.2
+26575,1394.0,Brazeau Formation,491937.5,5659515.0
+26600,1393.5,Brazeau Formation,491959.0,5659527.9
+26625,1393.5,Brazeau Formation,491980.4,5659540.7
+26650,1391.9,Brazeau Formation,492001.9,5659553.6
+26675,1389.6,Brazeau Formation,492023.3,5659566.4
+26700,1388.1,Brazeau Formation,492044.7,5659579.3
+26725,1385.3,Brazeau Formation,492066.2,5659592.2
+26750,1384.3,Brazeau Formation,492087.6,5659605.0
+26775,1381.6,Brazeau Formation,492109.1,5659617.9
+26800,1382.6,Brazeau Formation,492130.5,5659630.7
+26825,1379.9,Brazeau Formation,492151.9,5659643.6
+26850,1377.8,Brazeau Formation,492173.4,5659656.5
+26875,1374.3,Brazeau Formation,492194.8,5659669.3
+26900,1374.1,Brazeau Formation,492216.3,5659682.2
+26925,1373.0,Brazeau Formation,492237.7,5659695.0
+26950,1373.9,Brazeau Formation,492259.1,5659707.9
+26975,1373.9,Brazeau Formation,492280.6,5659720.7
+27000,1375.0,Brazeau Formation,492302.0,5659733.6
+27025,1373.5,Brazeau Formation,492323.5,5659746.5
+27050,1373.2,Brazeau Formation,492344.9,5659759.3
+27075,1370.3,Brazeau Formation,492366.3,5659772.2
+27100,1369.1,Brazeau Formation,492387.8,5659785.0
+27125,1366.1,Brazeau Formation,492409.2,5659797.9
+27150,1367.5,Brazeau Formation,492430.7,5659810.7
+27175,1364.7,Brazeau Formation,492452.1,5659823.6
+27200,1363.9,Brazeau Formation,492473.5,5659836.5
+27225,1362.3,Brazeau Formation,492495.0,5659849.3
+27250,1361.7,Brazeau Formation,492516.4,5659862.2
+27275,1360.1,Brazeau Formation,492537.9,5659875.0
+27300,1359.3,Brazeau Formation,492559.3,5659887.9
+27325,1361.5,Brazeau Formation,492580.7,5659900.7
+27350,1360.7,Brazeau Formation,492602.2,5659913.6
+27375,1362.4,Brazeau Formation,492623.6,5659926.5
+27400,1361.7,Brazeau Formation,492645.1,5659939.3
+27425,1363.3,Alberta and Smoky Groups,492666.5,5659952.2
+27450,1362.2,Alberta and Smoky Groups,492687.9,5659965.0
+27475,1362.5,Alberta and Smoky Groups,492709.4,5659977.9
+27500,1362.5,Alberta and Smoky Groups,492730.8,5659990.7
+27525,1362.2,Alberta and Smoky Groups,492752.3,5660003.6
+27550,1359.6,Alberta and Smoky Groups,492773.7,5660016.5
+27575,1359.4,Alberta and Smoky Groups,492795.1,5660029.3
+27600,1357.1,Alberta and Smoky Groups,492816.6,5660042.2
+27625,1357.6,Alberta and Smoky Groups,492838.0,5660055.0
+27650,1355.6,Alberta and Smoky Groups,492859.5,5660067.9
+27675,1357.7,Alberta and Smoky Groups,492880.9,5660080.8
+27700,1355.6,Alberta and Smoky Groups,492902.3,5660093.6
+27725,1355.3,Alberta and Smoky Groups,492923.8,5660106.5
+27750,1353.8,Alberta and Smoky Groups,492945.2,5660119.3
+27775,1353.9,Alberta and Smoky Groups,492966.7,5660132.2
+27800,1352.9,Alberta and Smoky Groups,492988.1,5660145.0
+27825,1352.5,Alberta and Smoky Groups,493009.5,5660157.9
+27850,1352.5,Alberta and Smoky Groups,493031.0,5660170.8
+27875,1352.0,Alberta and Smoky Groups,493052.4,5660183.6
+27900,1351.6,Alberta and Smoky Groups,493073.9,5660196.5
+27925,1351.9,Alberta and Smoky Groups,493095.3,5660209.3
+27950,1352.0,Alberta and Smoky Groups,493116.7,5660222.2
+27975,1352.1,Alberta and Smoky Groups,493138.2,5660235.0
+28000,1352.2,Alberta and Smoky Groups,493159.6,5660247.9
+28025,1351.8,Alberta and Smoky Groups,493181.1,5660260.8
+28050,1352.0,Alberta and Smoky Groups,493202.5,5660273.6
+28075,1351.8,Alberta and Smoky Groups,493223.9,5660286.5
+28100,1352.5,Alberta and Smoky Groups,493245.4,5660299.3
+28125,1352.2,Alberta and Smoky Groups,493266.8,5660312.2
+28150,1353.0,Alberta and Smoky Groups,493288.3,5660325.0
+28175,1352.9,Alberta and Smoky Groups,493309.7,5660337.9
+28200,1351.1,Alberta and Smoky Groups,493331.1,5660350.8
+28225,1351.7,Alberta and Smoky Groups,493352.6,5660363.6
+28250,1349.6,Alberta and Smoky Groups,493374.0,5660376.5
+28275,1350.1,Alberta and Smoky Groups,493395.5,5660389.3
+28300,1348.4,Alberta and Smoky Groups,493416.9,5660402.2
+28325,1350.4,Alberta and Smoky Groups,493438.4,5660415.0
+28350,1349.6,Alberta and Smoky Groups,493459.8,5660427.9
+28375,1349.6,Alberta and Smoky Groups,493481.2,5660440.8
+28400,1349.1,Alberta and Smoky Groups,493502.7,5660453.6
+28425,1350.9,Alberta and Smoky Groups,493524.1,5660466.5
+28450,1349.9,Alberta and Smoky Groups,493545.6,5660479.3
+28475,1350.8,Alberta and Smoky Groups,493567.0,5660492.2
+28500,1349.4,Alberta and Smoky Groups,493588.4,5660505.1
+28525,1350.6,Alberta and Smoky Groups,493609.9,5660517.9
+28550,1348.4,Alberta and Smoky Groups,493631.3,5660530.8
+28575,1349.8,Alberta and Smoky Groups,493652.8,5660543.6
+28600,1348.7,Alberta and Smoky Groups,493674.2,5660556.5
+28625,1348.6,Alberta and Smoky Groups,493695.6,5660569.3
+28650,1347.0,Alberta and Smoky Groups,493717.1,5660582.2
+28675,1347.0,Alberta and Smoky Groups,493738.5,5660595.1
+28700,1346.6,Alberta and Smoky Groups,493760.0,5660607.9
+28725,1346.6,Alberta and Smoky Groups,493781.4,5660620.8
+28750,1346.8,Alberta and Smoky Groups,493802.8,5660633.6
+28775,1347.0,Alberta and Smoky Groups,493824.3,5660646.5
+28800,1346.1,Alberta and Smoky Groups,493845.7,5660659.3
+28825,1345.5,Alberta and Smoky Groups,493867.2,5660672.2
+28850,1343.9,Alberta and Smoky Groups,493888.6,5660685.1
+28875,1343.4,Alberta and Smoky Groups,493910.0,5660697.9
+28900,1342.4,Alberta and Smoky Groups,493931.5,5660710.8
+28925,1342.1,Alberta and Smoky Groups,493952.9,5660723.6
+28950,1341.1,Alberta and Smoky Groups,493974.4,5660736.5
+28975,1341.0,Alberta and Smoky Groups,493995.8,5660749.3
+29000,1340.7,Alberta and Smoky Groups,494017.2,5660762.2
+29025,1341.2,Alberta and Smoky Groups,494038.7,5660775.1
+29050,1340.4,Alberta and Smoky Groups,494060.1,5660787.9
+29075,1339.2,Alberta and Smoky Groups,494081.6,5660800.8
+29100,1338.9,Alberta and Smoky Groups,494103.0,5660813.6
+29125,1337.4,Alberta and Smoky Groups,494124.4,5660826.5
+29150,1336.8,Alberta and Smoky Groups,494145.9,5660839.3
+29175,1337.2,Alberta and Smoky Groups,494167.3,5660852.2
+29200,1337.8,Alberta and Smoky Groups,494188.8,5660865.1
+29225,1336.5,Alberta and Smoky Groups,494210.2,5660877.9
+29250,1336.5,Alberta and Smoky Groups,494231.6,5660890.8
+29275,1334.9,Alberta and Smoky Groups,494253.1,5660903.6
+29300,1334.5,Alberta and Smoky Groups,494274.5,5660916.5
+29325,1334.0,Alberta and Smoky Groups,494296.0,5660929.4
+29350,1333.7,Alberta and Smoky Groups,494317.4,5660942.2
+29375,1333.4,Alberta and Smoky Groups,494338.8,5660955.1
+29400,1333.0,Alberta and Smoky Groups,494360.3,5660967.9
+29425,1333.0,Alberta and Smoky Groups,494381.7,5660980.8
+29450,1332.8,Alberta and Smoky Groups,494403.2,5660993.6
+29475,1332.9,Alberta and Smoky Groups,494424.6,5661006.5
+29500,1333.2,Alberta and Smoky Groups,494446.0,5661019.4
+29525,1334.2,Alberta and Smoky Groups,494467.5,5661032.2
+29550,1334.4,Alberta and Smoky Groups,494488.9,5661045.1
+29575,1336.8,Alberta and Smoky Groups,494510.4,5661057.9
+29600,1336.8,Alberta and Smoky Groups,494531.8,5661070.8
+29625,1335.0,Alberta and Smoky Groups,494553.2,5661083.6
+29650,1334.1,Alberta and Smoky Groups,494574.7,5661096.5
+29675,1333.6,Alberta and Smoky Groups,494596.1,5661109.4
+29700,1333.1,Alberta and Smoky Groups,494617.6,5661122.2
+29725,1333.3,Alberta and Smoky Groups,494639.0,5661135.1
+29750,1332.8,Alberta and Smoky Groups,494660.4,5661147.9
+29775,1333.4,Alberta and Smoky Groups,494681.9,5661160.8
+29800,1332.9,Alberta and Smoky Groups,494703.3,5661173.6
+29825,1332.8,Alberta and Smoky Groups,494724.8,5661186.5
+29850,1332.5,Alberta and Smoky Groups,494746.2,5661199.4
+29875,1332.5,Alberta and Smoky Groups,494767.6,5661212.2
+29900,1332.2,Alberta and Smoky Groups,494789.1,5661225.1
+29925,1332.7,Alberta and Smoky Groups,494810.5,5661237.9
+29950,1333.2,Alberta and Smoky Groups,494832.0,5661250.8
+29975,1333.3,Alberta and Smoky Groups,494853.4,5661263.6
+30000,1333.4,Alberta and Smoky Groups,494874.8,5661276.5
+30025,1333.2,Alberta and Smoky Groups,494896.3,5661289.4
+30050,1332.2,Alberta and Smoky Groups,494917.7,5661302.2
+30075,1331.9,Alberta and Smoky Groups,494939.2,5661315.1
+30100,1331.8,Alberta and Smoky Groups,494960.6,5661327.9
+30125,1331.8,Alberta and Smoky Groups,494982.0,5661340.8
+30150,1332.4,Alberta and Smoky Groups,495003.5,5661353.7
+30175,1333.0,Alberta and Smoky Groups,495024.9,5661366.5
+30200,1334.3,Alberta and Smoky Groups,495046.4,5661379.4
+30225,1333.7,Alberta and Smoky Groups,495067.8,5661392.2
+30250,1332.9,Alberta and Smoky Groups,495089.2,5661405.1
+30275,1332.3,Alberta and Smoky Groups,495110.7,5661417.9
+30300,1331.9,Alberta and Smoky Groups,495132.1,5661430.8
+30325,1331.4,Alberta and Smoky Groups,495153.6,5661443.7
+30350,1330.6,Alberta and Smoky Groups,495175.0,5661456.5
+30375,1330.1,Alberta and Smoky Groups,495196.4,5661469.4
+30400,1330.1,Alberta and Smoky Groups,495217.9,5661482.2
+30425,1329.9,Alberta and Smoky Groups,495239.3,5661495.1
+30450,1330.6,Alberta and Smoky Groups,495260.8,5661507.9
+30475,1330.6,Alberta and Smoky Groups,495282.2,5661520.8
+30500,1330.5,Alberta and Smoky Groups,495303.7,5661533.7

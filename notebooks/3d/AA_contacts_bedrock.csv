@@ -1,0 +1,17 @@
+distance,z_1,X,Y,unit_SW,unit_NE,under_quat
+1025,2120.73583984375,470025.626083116,5646374.59527267,"Pennsylvanian, Permian and Triassic strata",Mississippian strata,False
+2325,1927.87683105469,471140.517736697,5647043.18827351,Mississippian strata,Devonian (undivided),False
+3225,1851.79614257812,471912.36580456,5647506.06035102,Devonian (undivided),"Pennsylvanian, Permian and Triassic strata",True
+3775,1711.22534179688,472384.050734921,5647788.9266206,"Pennsylvanian, Permian and Triassic strata",Mississippian strata,True
+7625,2515.30029296875,475685.845247447,5649768.99050772,Mississippian strata,Devonian (undivided),False
+9525,2094.1787109375,477315.302279603,5650746.16489356,Devonian (undivided),Fernie Formation and Kootenay Group,False
+13375,1292.64733886719,480617.09679213,5652726.22878068,Fernie Formation and Kootenay Group,"Pennsylvanian, Permian and Triassic strata",True
+14075,1293.23425292969,481217.423067135,5653086.24039652,"Pennsylvanian, Permian and Triassic strata",Mississippian strata,True
+17375,1568.24206542969,484047.5326493,5654783.43801404,Mississippian strata,Devonian (undivided),False
+20125,1732.67333984375,486405.957301105,5656197.76936198,Devonian (undivided),Mississippian strata,False
+20750,1696.4501953125,486941.962903788,5656519.20830469,Mississippian strata,Devonian (undivided),False
+20975,1480.31896972656,487134.924920754,5656634.92632407,Devonian (undivided),Mississippian strata,False
+23125,1517.939453125,488978.784193983,5657740.676287,Mississippian strata,Devonian (undivided),False
+24800,2053.37524414062,490415.279209173,5658602.13265347,Devonian (undivided),Middle and Upper Cambrian strata,False
+25325,1447.3916015625,490865.523915426,5658872.14136535,Middle and Upper Cambrian strata,Brazeau Formation,False
+27425,1363.265625,492666.502740441,5659952.17621287,Brazeau Formation,Alberta and Smoky Groups,True

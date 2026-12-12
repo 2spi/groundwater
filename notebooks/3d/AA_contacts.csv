@@ -1,0 +1,17 @@
+id,distance_m,elevation_m,X,Y,unit_SW,unit_NE
+1,1025,2120.7,470025.6,5646374.6,"Pennsylvanian, Permian and Triassic strata",Mississippian strata
+2,2325,1927.9,471140.5,5647043.2,Mississippian strata,Devonian (undivided)
+3,3225,1851.8,471912.4,5647506.1,Devonian (undivided),"Pennsylvanian, Permian and Triassic strata"
+4,3775,1711.2,472384.1,5647788.9,"Pennsylvanian, Permian and Triassic strata",Mississippian strata
+5,7625,2515.3,475685.8,5649769.0,Mississippian strata,Devonian (undivided)
+6,9525,2094.2,477315.3,5650746.2,Devonian (undivided),Fernie Formation and Kootenay Group
+7,13375,1292.6,480617.1,5652726.2,Fernie Formation and Kootenay Group,"Pennsylvanian, Permian and Triassic strata"
+8,14075,1293.2,481217.4,5653086.2,"Pennsylvanian, Permian and Triassic strata",Mississippian strata
+9,17375,1568.2,484047.5,5654783.4,Mississippian strata,Devonian (undivided)
+10,20125,1732.7,486406.0,5656197.8,Devonian (undivided),Mississippian strata
+11,20750,1696.5,486942.0,5656519.2,Mississippian strata,Devonian (undivided)
+12,20975,1480.3,487134.9,5656634.9,Devonian (undivided),Mississippian strata
+13,23125,1517.9,488978.8,5657740.7,Mississippian strata,Devonian (undivided)
+14,24800,2053.4,490415.3,5658602.1,Devonian (undivided),Middle and Upper Cambrian strata
+15,25325,1447.4,490865.5,5658872.1,Middle and Upper Cambrian strata,Brazeau Formation
+16,27425,1363.3,492666.5,5659952.2,Brazeau Formation,Alberta and Smoky Groups
